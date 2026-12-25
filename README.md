@@ -1,49 +1,10 @@
-<h1 align="center" id="title">Building my own Blog</h1>
+# nismo-blog
 
-<p id="description">This my Blog appilcation with built in Realtime chat. I made it for learn Firebase. </p>
+Personal blog built with React 18, TypeScript, Vite, Tailwind CSS, Zustand, and Firebase.
 
-<h2>🚀 Demo</h2>
+## Run locally
 
-[https://nismo-blog.netlify.app/](https://nismo-blog.netlify.app/)
-
-  
-  
-<h2>🧐 Features</h2>
-
-Here're some of the project's best features:
-
-*   Real-time database 🔗
-*   Add posts
-*   Youtube Integration
-*   Post video/audio/photo
-*   Real-time chat 
-*   24/7 online
-
-<h2>🛠️ Installation Steps:</h2>
-
-<p>1. Install packages</p>
-
-```
-npm i & yarn install
-```
-<p>2. Add your firebase api</p>
-
-<p>3. Start the app</p>
-
-```
+```bash
+npm install
 npm run dev
 ```
-
-  
-  
-<h2>💻 Built with</h2>
-
-Technologies used in the project:
-
-*   ReactJS
-*   TypeScript
-*   Firebase
-*   Tailwind CSS
-
-idk the env file, guess it on your own
-
